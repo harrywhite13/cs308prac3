@@ -1,0 +1,153 @@
+/*!**************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[3]!./src/app/search/page.module.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************/
+.page_main__XM0xD {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6rem;
+    min-height: 100vh;
+  }
+  
+  .page_input-block__sMxbF {
+    margin-bottom: 40px;
+  }
+  
+  .page_todo-app__2EGLd {
+    width: 800px;
+    height: 600px;
+    border-radius: 15px;
+    margin: 80px 0px;
+  }
+  .page_input-section__dZ4Cx {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    height: 30px;
+  }
+  .page_input-section__dZ4Cx input[type="text"] {
+    flex-grow: 1;
+    padding: 16px;
+    border: none;
+    background-color: rgb(33, 33, 33);
+    color: #fff;
+    font-size: 16px;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+    box-shadow: 9px 21px 30px -19px rgba(0, 0, 0, 0.63);
+  }
+  .page_input-section__dZ4Cx input[type="text"]::placeholder {
+    color: #ddd;
+  }
+  .page_input-section__dZ4Cx input[type="text"]:focus {
+    outline: none;
+    background-color: #555;
+  }
+  .page_input-section__dZ4Cx input[type="submit"] {
+    margin-left: 10px;
+    padding: 16px 23px;
+    border: none;
+    background-color: rgb(33, 33, 33);
+    color: #ffffff;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 9px 21px 30px -19px rgba(0, 0, 0, 0.63);
+  }
+  .page_input-section__dZ4Cx button:hover {
+    outline: none;
+    background-color: #555;
+  }
+  .page_input-section__dZ4Cx button[type="text"]::placeholder {
+    color: #ddd;
+  }
+  .page_add__XU9w3 {
+    margin-right: 10px;
+  }
+  .page_todos__91cVh {
+    width: 100%;
+    height: 500px;
+    margin-top: 50px;
+    padding: 10px 5px;
+    background-color: rgb(33, 33, 33);
+    border-radius: 30px;
+    box-shadow: 9px 21px 30px -19px rgba(0, 0, 0, 0.63);
+  }
+  .page_todo-list__BuAqX {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  .page_todo-list__BuAqX li {
+    display: flex;
+    align-items: center;
+    padding: 7px 30px;
+    background-color: rgb(38 37 37);
+    border-radius: 80px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+  .page_todo-list__BuAqX li span {
+    margin-left: 10px;
+    color: #fff;
+    /* font-size: 13px */
+  }
+  .page_delete-button__gdFbX {
+    padding: 3px;
+    border-radius: 80px;
+  }
+  .page_delete-button__gdFbX :hover {
+    outline: none;
+    background-color: #555;
+  }
+  .page_todo-text__fncJ8 {
+    color: #fff !important;
+    margin-right: auto;
+    font-size: 16px !important;
+  }
+  .page_span-button__EPgCd {
+    margin-left: auto;
+    display: block;
+    padding: 5px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px !important;
+  
+  }
+  .page_span-button__EPgCd:hover {
+    background-color: rgb(52, 53, 53);
+    border-radius: 80px;
+    /* padding: 4px 6px; */
+    color: 0 2px 4px rgba(0, 0, 0, 0.2) !important;
+  }
+  .page_face__hzxYd {
+    width: 100px;
+    z-index: 100;
+    height: 100px;
+    /* margin: auto; */
+    top: 50%;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 30%;
+  }
+  .page_not-found__0CVFa{
+    color: #fff;
+    top: 60%;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 30%;
+  }
+  
+  .page_search-header__EYbwo {
+    display: flex;
+    align-items: center;
+  }
+  
+  .page_search-header-item__hSt0f {
+    margin: 20px;
+  }
